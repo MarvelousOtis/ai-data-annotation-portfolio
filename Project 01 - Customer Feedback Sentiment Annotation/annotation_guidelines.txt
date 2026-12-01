@@ -1,0 +1,29 @@
+Customer Feedback Sentiment Annotation Guidelines
+
+Project Objective
+Classify customer feedback into three sentiment categories: Positive, Negative, and Neutral.
+
+Label Definitions
+
+Positive
+Use when the customer expresses satisfaction, appreciation, praise, or a positive experience.
+
+**Negative**
+Use when the customer expresses dissatisfaction, frustration, complaints, or a negative experience.
+ 
+**Neutral**
+Use when the statement is factual and does not clearly express satisfaction or dissatisfaction.
+
+## Annotation Rules
+1. Read the entire customer feedback before assigning a label.
+2. Identify the overall sentiment rather than relying on individual words.
+3. For mixed feedback, select the dominant sentiment.
+4. If positive and negative opinions are equally balanced, select Neutral.
+5. Do not assume that a successful transaction automatically means positive sentiment.
+6. Apply the same rules consistently across all entries.
+
+## Annotation Tool
+Label Studio
+
+## Dataset
+15 customer feedback entries.

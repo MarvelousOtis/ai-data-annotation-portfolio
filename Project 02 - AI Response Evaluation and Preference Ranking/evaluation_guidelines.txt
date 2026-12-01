@@ -1,0 +1,50 @@
+
+AI RESPONSE EVALUATION GUIDELINES
+
+Project: AI Response Evaluation and Preference Ranking
+
+OBJECTIVE
+Evaluate AI-generated responses based on their accuracy, relevance, instruction following, clarity, and helpfulness.
+
+EVALUATION CRITERIA
+
+1. FACTUAL ACCURACY
+Determine whether the response contains correct, reliable information and avoids misleading claims.
+
+2. INSTRUCTION FOLLOWING
+Check whether the response follows the user's specific requirements, including format, length, language, and requested number of examples.
+
+3. RELEVANCE
+Determine whether the response directly addresses the user's question without unnecessary or unrelated information.
+
+4. CLARITY
+Assess whether the response is understandable, well-structured, and appropriate for the user's level of knowledge.
+
+5. HELPFULNESS
+Determine whether the response provides useful information that helps the user achieve their goal.
+
+SCORING SCALE
+
+5 - Excellent: Fully satisfies the criterion.
+4 - Good: Mostly satisfies the criterion, with minor weaknesses.
+3 - Fair: Partially satisfies the criterion. 
+2 - Poor: Has significant weaknesses.
+1 - Very Poor: Fails the criterion almost entirely.
+
+PREFERENCE RANKING
+
+Compare both responses and select the one that better satisfies the user's request.
+
+If both responses are equally strong, select Tie.
+
+JUSTIFICATION
+
+Provide a brief explanation identifying the strengths and weaknesses that influenced the evaluation.
+
+IMPORTANT RULES
+
+- Evaluate responses against the user's actual request.
+- Do not reward an answer simply because it sounds convincing.
+- Do not assume that a longer response is automatically better.
+- Distinguish factual accuracy from clarity and relevance.
+- Apply the same evaluation criteria consistently.

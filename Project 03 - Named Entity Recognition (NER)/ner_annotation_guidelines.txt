@@ -1,0 +1,49 @@
+
+NAMED ENTITY RECOGNITION (NER) ANNOTATION GUIDELINES
+
+Project: Named Entity Recognition – Entity Extraction
+
+OBJECTIVE
+Identify and label named entities in text accurately and consistently.
+
+ENTITY CATEGORIES
+
+1. PERSON
+Names of individuals.
+Example: John Okafor
+
+2. ORGANIZATION
+Names of companies, institutions, banks, and agencies.
+Example: Microsoft
+
+3. LOCATION
+Names of cities, countries, and geographical places.
+Example: Lagos
+
+4. DATE
+Dates, months, years, and days of the week.
+Example: 12 March 2026
+
+5. MONEY
+Monetary amounts, including currency symbols.
+Example: ₦150,000
+
+ANNOTATION RULES
+
+- Select the complete entity whenever possible.
+- Assign the correct category to each entity.
+- Do not label ordinary quantities as MONEY.
+- Treat separate entities as separate annotations.
+- Do not split complete organization or person names.
+- Avoid including unrelated words in entity spans.
+- Leave text unlabelled when it does not belong to any of the five categories.
+
+QUALITY CONTROL
+
+Review annotations for:
+- Correct entity classification.
+- Accurate text boundaries.
+- Missing entities.
+- Consistency across all tasks.
+
+END OF GUIDELINES

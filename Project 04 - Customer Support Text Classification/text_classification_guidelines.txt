@@ -1,0 +1,32 @@
+TEXT CLASSIFICATION ANNOTATION GUIDELINES
+Project: Customer Support Text Classification
+
+OBJECTIVE
+Assign one primary category to each customer support message based on the main reason for contact.
+
+CATEGORIES
+
+BILLING
+Use for payment issues, duplicate or unexpected charges, invoices, and billing enquiries.
+
+TECHNICAL SUPPORT
+Use for app crashes, website errors, failed features, and other technical malfunctions.
+
+ACCOUNT ACCESS
+Use for forgotten passwords, login problems, and locked accounts.
+
+DELIVERY
+Use for shipping delays, package tracking, missing packages, and delivery communication.
+
+CANCELLATION & REFUND
+Use for requests to cancel an order or subscription and requests for refunds.
+
+ANNOTATION RULES
+- Assign exactly one primary category per message.
+- Classify by the main reason for contact, not isolated keywords.
+- Distinguish account access problems from general technical faults.
+- Use CANCELLATION & REFUND when the customer requests cancellation or a refund.
+- Apply the same rules consistently to similar messages.
+
+QUALITY CONTROL
+Check that every task has one label, that the label matches the main issue, and that no tasks were skipped.

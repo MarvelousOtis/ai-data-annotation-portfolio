@@ -1,0 +1,33 @@
+AI HALLUCINATION AND FACTUAL ACCURACY EVALUATION GUIDELINES
+
+PROJECT OBJECTIVE
+Evaluate AI-generated responses to determine whether their claims are factually accurate, inaccurate, or unsupported.
+
+EVALUATION LABELS
+
+ACCURATE
+Use when the response contains claims that are factually correct and supported by reliable information.
+
+INACCURATE
+Use when the response contains claims that are demonstrably false or misleading.
+
+UNSUPPORTED
+Use when a claim cannot be verified from the information available. Do not automatically treat an unsupported claim as false.
+
+HALLUCINATION IDENTIFICATION
+Flag a hallucination when an AI presents fabricated, false, or unsupported information as though it were factual.
+
+EVALUATION RULES
+1. Evaluate the actual claims made in the response.
+2. Do not judge a response based only on how confident or convincing it sounds.
+3. Pay attention to absolute words such as all, always, never, and every.
+4. Consider important conditions and exceptions.
+5. Do not mark a response inaccurate simply because it lacks extra details.
+6. Use reliable factual knowledge to support evaluation decisions.
+7. Provide a brief explanation for every decision.
+
+QUALITY CONTROL
+- Check that the selected label matches the explanation.
+- Identify the specific claim that is incorrect or unsupported.
+- Avoid assumptions when evidence is insufficient.
+- Apply the same evaluation rules consistently.
